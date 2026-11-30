@@ -69,10 +69,11 @@ function handleCommand(command) {
     align-items: center;
     gap: 6px;
     padding: 8px 12px;
-    border: 1px solid transparent;
+    border: 1px solid rgb(255 255 255 / .25);
     border-radius: 8px;
-    background: transparent;
-    color: #475569;
+    /* Fundo escuro translúcido: mantém o nome legível na parte mais clara do gradiente. */
+    background: rgb(15 23 42 / .22);
+    color: #fff;
     font: inherit;
     font-weight: 600;
     cursor: pointer;
@@ -80,8 +81,8 @@ function handleCommand(command) {
 
 .user-menu-trigger:hover,
 .user-menu-trigger:focus-visible {
-    border-color: #cbd5e1;
-    color: #2563eb;
+    border-color: rgb(255 255 255 / .6);
+    background: rgb(15 23 42 / .35);
 }
 
 .menu-icon {

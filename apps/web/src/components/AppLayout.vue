@@ -36,17 +36,18 @@ defineProps({
   justify-content: space-between;
   gap: 16px;
   padding: 14px clamp(16px, 4vw, 40px);
-  background: #fff;
-  border-bottom: 1px solid #e2e8f0;
+  /* Mesmo gradiente do painel do login, com texto branco. */
+  background: var(--brand-gradient);
+  color: #fff;
 }
 
 .topbar .brand {
-  color: #172033;
+  color: #fff;
 }
 
+/* Logo igual ao do login: "T" com borda branca translúcida. */
 .topbar .brand-mark {
-  border-color: #2563eb;
-  background: #2563eb;
+  background: rgb(255 255 255 / .12);
   color: #fff;
 }
 
