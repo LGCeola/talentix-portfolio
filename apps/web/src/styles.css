@@ -3,6 +3,8 @@
   color: #172033;
   background: #f8fafc;
   font-synthesis: none;
+  /* Gradiente da marca: painel do login/cadastro e header das páginas internas. */
+  --brand-gradient: linear-gradient(145deg, #172554 0%, #1d4ed8 56%, #38bdf8 125%);
 }
 
 * {
@@ -27,7 +29,7 @@ input {
 
 .auth-intro {
   color: #fff;
-  background: linear-gradient(145deg, #172554 0%, #1d4ed8 56%, #38bdf8 125%);
+  background: var(--brand-gradient);
   padding: 42px clamp(36px, 8vw, 120px);
   display: flex;
   flex-direction: column;
