@@ -456,7 +456,9 @@ A resposta indica uma oportunidade de melhoria relacionada à padronização das
 
 <br>
 
-**Avaliador 1:** (./imgs/ass_claudinei.png)
+**Avaliador 1:**
+
+![Assinatura do avaliador 1](./imgs/ass_claudinei.png)
 
 - **Status:** 
   - [X] Aprovado
@@ -465,7 +467,9 @@ A resposta indica uma oportunidade de melhoria relacionada à padronização das
 
 <br><br><br>
 
-**Avaliador 2:** (./imgs/ass_janaina.png)
+**Avaliador 2:**
+
+![Assinatura da avaliadora 2](./imgs/ass_janaina.png)
 
 - **Status:** 
   - [X] Aprovado
